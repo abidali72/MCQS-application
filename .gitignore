@@ -8,9 +8,53 @@ pnpm-debug.log*
 lerna-debug.log*
 
 node_modules
+server/node_modules
+
+# Environment files
+.env
+server/.env
+*.env.local
+
+# Build / debug artifacts
 dist
 dist-ssr
 *.local
+*.bak
+build_log*.txt
+lint_errors.txt
+test_output.txt
+tsc_errors*.txt
+error*.txt
+error.log
+
+# Server debug / seed / migration scripts
+*.bak
+*Debug*.js
+*debug*.js
+server/fix_*.js
+server/populate_*.js
+server/seed-*.js
+server/seed_*.js
+server/server_debug*.*
+server/scripts/
+server/check_*.js
+server/create_*.js
+server/setup_*.js
+server/debug_*.js
+server/verify_*.js
+server/list_users_check.js
+server/ensure_db.js
+server/init_*.js
+server/test_*.js
+server/migrate_*.js
+server/database_schema.sql
+server/*.sql
+
+# Root debug / test artifacts
+check_port.*
+debug_list_users.js
+fix_log.txt
+query
 
 # Editor directories and files
 .vscode/*

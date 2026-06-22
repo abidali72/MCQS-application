@@ -1,0 +1,145 @@
+[
+    {
+        "id": 1,
+        "subject": "Physics",
+        "chapter": "Motion and Force",
+        "question": "Which of the following is a vector quantity?",
+        "options": [
+            "Speed",
+            "Distance",
+            "Velocity",
+            "Mass"
+        ],
+        "correctAnswer": "Velocity"
+    },
+    {
+        "id": 2,
+        "subject": "Physics",
+        "chapter": "Work and Energy",
+        "question": "The kinetic energy of a body of mass 'm' moving with velocity 'v' is given by:",
+        "options": [
+            "mv",
+            "mv^2",
+            "1/2 mv^2",
+            "mgh"
+        ],
+        "correctAnswer": "1/2 mv^2"
+    },
+    {
+        "id": 3,
+        "subject": "Mathematics",
+        "chapter": "Quadratic Equations",
+        "question": "The discriminant of the quadratic equation ax^2 + bx + c = 0 is:",
+        "options": [
+            "b^2 - 4ac",
+            "b^2 + 4ac",
+            "sqrt(b^2 - 4ac)",
+            "4ac - b^2"
+        ],
+        "correctAnswer": "b^2 - 4ac"
+    },
+    {
+        "id": 4,
+        "subject": "Mathematics",
+        "chapter": "Trigonometry",
+        "question": "The value of sin(90°) is:",
+        "options": [
+            "0",
+            "1",
+            "-1",
+            "Infinity"
+        ],
+        "correctAnswer": "1"
+    },
+    {
+        "id": 5,
+        "subject": "Biology",
+        "chapter": "Cell Structure",
+        "question": "Which organelle is known as the powerhouse of the cell?",
+        "options": [
+            "Nucleus",
+            "Ribosome",
+            "Mitochondria",
+            "Golgi Apparatus"
+        ],
+        "correctAnswer": "Mitochondria"
+    },
+    {
+        "id": 6,
+        "subject": "Biology",
+        "chapter": "Genetics",
+        "question": "The basic unit of heredity is:",
+        "options": [
+            "Gene",
+            "Chromosome",
+            "DNA",
+            "RNA"
+        ],
+        "correctAnswer": "Gene"
+    },
+    {
+        "id": 7,
+        "subject": "Chemistry",
+        "chapter": "Atomic Structure",
+        "question": "The nucleus of an atom consists of:",
+        "options": [
+            "Electrons and Protons",
+            "Protons and Neutrons",
+            "Electrons and Neutrons",
+            "Only Protons"
+        ],
+        "correctAnswer": "Protons and Neutrons"
+    },
+    {
+        "id": 8,
+        "subject": "Chemistry",
+        "chapter": "Chemical Bonding",
+        "question": "Which type of bond is formed by the transfer of electrons?",
+        "options": [
+            "Covalent Bond",
+            "Ionic Bond",
+            "Metallic Bond",
+            "Hydrogen Bond"
+        ],
+        "correctAnswer": "Ionic Bond"
+    },
+    {
+        "id": 9,
+        "subject": "English",
+        "chapter": "Grammar",
+        "question": "Identify the verb in the sentence: 'She sings beautifully.'",
+        "options": [
+            "She",
+            "Sings",
+            "Beautifully",
+            "None"
+        ],
+        "correctAnswer": "Sings"
+    },
+    {
+        "id": 10,
+        "subject": "Urdu",
+        "chapter": "Poetry",
+        "question": "Who is known as the 'Poet of the East'?",
+        "options": [
+            "Mirza Ghalib",
+            "Allama Iqbal",
+            "Faiz Ahmed Faiz",
+            "Mir Taqi Mir"
+        ],
+        "correctAnswer": "Allama Iqbal"
+    },
+    {
+        "id": 11,
+        "subject": "Islamiat",
+        "chapter": "Pillars of Islam",
+        "question": "How many times is Namaz (Prayer) obligatory in a day?",
+        "options": [
+            "3",
+            "4",
+            "5",
+            "6"
+        ],
+        "correctAnswer": "5"
+    }
+]
